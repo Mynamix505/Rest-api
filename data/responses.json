@@ -1,0 +1,188 @@
+[
+  {
+    "id": "2e21df2d-6c0a-4f2c-9b3a-3d4a305ba102",
+    "surveyId": "95fc7ddf-0f95-4a48-a424-fc691c593229",
+    "answers": [
+      {
+        "questionId": "10a4c85c-6a3a-4afa-ae49-db9bc3ecdd22",
+        "value": "Іван"
+      },
+      {
+        "questionId": "efe88542-4b67-41fe-b761-31d68b4e9a1a",
+        "value": "TS"
+      }
+    ],
+    "submittedAt": "2026-05-19T19:38:02.227Z"
+  },
+  {
+    "id": "5f27eafd-559b-4406-b24a-3c24a7fa217e",
+    "surveyId": "a7c61f9a-9cc2-416a-8e48-734e717b0142",
+    "answers": [
+      {
+        "questionId": "55b9f0a1-b7c5-411f-9604-be6080a09e87",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "a22c2e68-f5f7-49b2-aa11-60d4d5648ae0",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "c84dd85b-d9ff-408e-bd06-c224c6f69d66",
+        "value": [
+          "Молоко",
+          "Цукор"
+        ]
+      },
+      {
+        "questionId": "9043f89e-b654-4bfd-8972-7674520bc722",
+        "value": "Більше пінки!"
+      }
+    ],
+    "submittedAt": "2026-05-19T19:44:03.807Z"
+  },
+  {
+    "id": "99453c4b-f34e-4b3d-bc02-32bef5f858f2",
+    "surveyId": "a7c61f9a-9cc2-416a-8e48-734e717b0142",
+    "answers": [
+      {
+        "questionId": "55b9f0a1-b7c5-411f-9604-be6080a09e87",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "a22c2e68-f5f7-49b2-aa11-60d4d5648ae0",
+        "value": "Рідко"
+      },
+      {
+        "questionId": "c84dd85b-d9ff-408e-bd06-c224c6f69d66",
+        "value": [
+          "Сироп"
+        ]
+      },
+      {
+        "questionId": "9043f89e-b654-4bfd-8972-7674520bc722",
+        "value": "Без цукру, будь ласка"
+      }
+    ],
+    "submittedAt": "2026-05-19T19:44:03.808Z"
+  },
+  {
+    "id": "1e7a82a5-4615-4a7e-b1e4-4f2c62391c74",
+    "surveyId": "a7c61f9a-9cc2-416a-8e48-734e717b0142",
+    "answers": [
+      {
+        "questionId": "55b9f0a1-b7c5-411f-9604-be6080a09e87",
+        "value": "Робуста"
+      },
+      {
+        "questionId": "a22c2e68-f5f7-49b2-aa11-60d4d5648ae0",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "c84dd85b-d9ff-408e-bd06-c224c6f69d66",
+        "value": [
+          "Молоко",
+          "Сироп",
+          "Кориця"
+        ]
+      },
+      {
+        "questionId": "9043f89e-b654-4bfd-8972-7674520bc722",
+        "value": "Дуже гарячу"
+      }
+    ],
+    "submittedAt": "2026-05-19T19:44:03.810Z"
+  },
+  {
+    "id": "a760956d-6070-4613-a077-b7a4424db366",
+    "surveyId": "b772759a-da44-41a5-8249-51f333759304",
+    "answers": [
+      {
+        "questionId": "0a7e8cad-1d95-4601-b663-35b0c5aadc48",
+        "value": "Іван"
+      },
+      {
+        "questionId": "13e2d2b6-e7d8-4870-b395-8f23c4d9f5f6",
+        "value": "TS"
+      }
+    ],
+    "submittedAt": "2026-05-19T20:18:00.143Z"
+  },
+  {
+    "id": "fb22a363-d794-4a87-a05f-0b59ff51f09c",
+    "surveyId": "6d626c12-e576-4a11-9d81-b823ce804c2d",
+    "answers": [
+      {
+        "questionId": "3d6df4f9-d5cc-41dd-9330-7cd039cf0c38",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "ec0fe157-b577-4e69-9fb6-3794ee87b2e3",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "6a200e63-10d3-45ed-8f6f-8a8751892eb7",
+        "value": [
+          "Молоко",
+          "Цукор"
+        ]
+      },
+      {
+        "questionId": "2a0ac2f1-0b79-41ff-8797-dbef6461affa",
+        "value": "Більше пінки!"
+      }
+    ],
+    "submittedAt": "2026-05-19T20:19:58.247Z"
+  },
+  {
+    "id": "5f6bf6f0-e4a2-4b7f-ae5d-c2f7a7d2c778",
+    "surveyId": "6d626c12-e576-4a11-9d81-b823ce804c2d",
+    "answers": [
+      {
+        "questionId": "3d6df4f9-d5cc-41dd-9330-7cd039cf0c38",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "ec0fe157-b577-4e69-9fb6-3794ee87b2e3",
+        "value": "Рідко"
+      },
+      {
+        "questionId": "6a200e63-10d3-45ed-8f6f-8a8751892eb7",
+        "value": [
+          "Сироп"
+        ]
+      },
+      {
+        "questionId": "2a0ac2f1-0b79-41ff-8797-dbef6461affa",
+        "value": "Без цукру, будь ласка"
+      }
+    ],
+    "submittedAt": "2026-05-19T20:19:58.248Z"
+  },
+  {
+    "id": "1f6bdc10-1f67-4b79-a4e3-66f93c9db5d1",
+    "surveyId": "6d626c12-e576-4a11-9d81-b823ce804c2d",
+    "answers": [
+      {
+        "questionId": "3d6df4f9-d5cc-41dd-9330-7cd039cf0c38",
+        "value": "Робуста"
+      },
+      {
+        "questionId": "ec0fe157-b577-4e69-9fb6-3794ee87b2e3",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "6a200e63-10d3-45ed-8f6f-8a8751892eb7",
+        "value": [
+          "Молоко",
+          "Сироп",
+          "Кориця"
+        ]
+      },
+      {
+        "questionId": "2a0ac2f1-0b79-41ff-8797-dbef6461affa",
+        "value": "Дуже гарячу"
+      }
+    ],
+    "submittedAt": "2026-05-19T20:19:58.250Z"
+  }
+]

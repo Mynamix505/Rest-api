@@ -1,0 +1,68 @@
+[
+  {
+    "id": "95fc7ddf-0f95-4a48-a424-fc691c593229",
+    "title": "Тестове опитування",
+    "description": "Це опис для тестування",
+    "questions": [
+      {
+        "text": "Ваше ім'я?",
+        "type": "text",
+        "id": "10a4c85c-6a3a-4afa-ae49-db9bc3ecdd22"
+      },
+      {
+        "text": "Ваша улюблена мова?",
+        "type": "single_choice",
+        "options": [
+          "JS",
+          "TS",
+          "Python"
+        ],
+        "id": "efe88542-4b67-41fe-b761-31d68b4e9a1a"
+      },
+      {
+        "text": "Що ви знаєте?",
+        "type": "multiple_choice",
+        "options": [
+          "HTML",
+          "CSS",
+          "React"
+        ],
+        "id": "1e8a0fe0-d7d8-41f5-88d4-bef803107ec2"
+      }
+    ],
+    "createdAt": "2026-05-19T19:38:02.220Z"
+  },
+  {
+    "id": "b772759a-da44-41a5-8249-51f333759304",
+    "title": "Тестове опитування",
+    "description": "Це опис для тестування",
+    "questions": [
+      {
+        "text": "Ваше ім'я?",
+        "type": "text",
+        "id": "0a7e8cad-1d95-4601-b663-35b0c5aadc48"
+      },
+      {
+        "text": "Ваша улюблена мова?",
+        "type": "single_choice",
+        "options": [
+          "JS",
+          "TS",
+          "Python"
+        ],
+        "id": "13e2d2b6-e7d8-4870-b395-8f23c4d9f5f6"
+      },
+      {
+        "text": "Що ви знаєте?",
+        "type": "multiple_choice",
+        "options": [
+          "HTML",
+          "CSS",
+          "React"
+        ],
+        "id": "851cf52f-bee7-4abb-ba3b-33f756c4999f"
+      }
+    ],
+    "createdAt": "2026-05-19T20:18:00.137Z"
+  }
+]
