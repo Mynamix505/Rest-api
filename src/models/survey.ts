@@ -14,6 +14,8 @@ export interface Question {
   text: string;
   type: QuestionType;
   options?: string[]; // Лише для типів з вибором
+  required: boolean; // Чи є запитання обов'язковим
+  correctAnswer?: string | string[]; // Правильна відповідь (для режиму тесту)
 }
 
 /**

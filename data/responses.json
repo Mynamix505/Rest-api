@@ -184,5 +184,178 @@
       }
     ],
     "submittedAt": "2026-05-19T20:19:58.250Z"
+  },
+  {
+    "id": "fd1536b2-911c-4b3a-9e0b-490e8a6f397c",
+    "surveyId": "741e7267-d0fb-42c7-a100-2a2c99e8a9d2",
+    "answers": [
+      {
+        "questionId": "b6a5e3c0-b728-4115-95aa-74dfa4014aa9",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "b820629b-d0b2-46de-9c46-f1b472f924c6",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "cafade5a-a0e6-4eae-8501-9a38879ec13c",
+        "value": [
+          "Молоко",
+          "Цукор"
+        ]
+      },
+      {
+        "questionId": "9e489c97-7327-40c0-ab00-0d3b0fd0ea15",
+        "value": "Більше пінки!"
+      }
+    ],
+    "submittedAt": "2026-06-02T22:28:47.987Z"
+  },
+  {
+    "id": "520d07a9-446e-42f2-9d70-5e57e7dfcb2e",
+    "surveyId": "741e7267-d0fb-42c7-a100-2a2c99e8a9d2",
+    "answers": [
+      {
+        "questionId": "b6a5e3c0-b728-4115-95aa-74dfa4014aa9",
+        "value": "Арабіка"
+      },
+      {
+        "questionId": "b820629b-d0b2-46de-9c46-f1b472f924c6",
+        "value": "Рідко"
+      },
+      {
+        "questionId": "cafade5a-a0e6-4eae-8501-9a38879ec13c",
+        "value": [
+          "Сироп"
+        ]
+      },
+      {
+        "questionId": "9e489c97-7327-40c0-ab00-0d3b0fd0ea15",
+        "value": "Без цукру, будь ласка"
+      }
+    ],
+    "submittedAt": "2026-06-02T22:28:47.988Z"
+  },
+  {
+    "id": "47a13a5e-f582-441a-a7d8-93e215afe5a8",
+    "surveyId": "741e7267-d0fb-42c7-a100-2a2c99e8a9d2",
+    "answers": [
+      {
+        "questionId": "b6a5e3c0-b728-4115-95aa-74dfa4014aa9",
+        "value": "Робуста"
+      },
+      {
+        "questionId": "b820629b-d0b2-46de-9c46-f1b472f924c6",
+        "value": "Щодня"
+      },
+      {
+        "questionId": "cafade5a-a0e6-4eae-8501-9a38879ec13c",
+        "value": [
+          "Молоко",
+          "Сироп",
+          "Кориця"
+        ]
+      },
+      {
+        "questionId": "9e489c97-7327-40c0-ab00-0d3b0fd0ea15",
+        "value": "Дуже гарячу"
+      }
+    ],
+    "submittedAt": "2026-06-02T22:28:47.990Z"
+  },
+  {
+    "id": "8fe31bcf-3661-44ed-a0c5-807c356223ff",
+    "surveyId": "acd5ae1c-8926-44cc-87af-c96791513d7e",
+    "answers": [
+      {
+        "questionId": "7646f2d0-b889-46ef-976a-ac1472cdaaa0",
+        "value": "Варіант 1sdfsdf"
+      },
+      {
+        "questionId": "455b931c-d4ec-48b0-baab-2c1efe51ab77",
+        "value": [
+          "Варіант 3sdfs",
+          "Варіант 2sdfsdf"
+        ]
+      }
+    ],
+    "submittedAt": "2026-06-02T22:35:33.798Z"
+  },
+  {
+    "id": "643d1630-0c57-4395-9c78-9c9b9b9f9e3b",
+    "surveyId": "5fae6a89-e241-4fe3-b4b0-a188910cd964",
+    "answers": [
+      {
+        "questionId": "03413cc9-0f04-40d2-bcee-ddc1255c8160",
+        "value": "1"
+      },
+      {
+        "questionId": "061e2c4e-076d-476b-81b5-e5e61d900e3b",
+        "value": "рошен"
+      },
+      {
+        "questionId": "ea7e61d1-3d70-458a-b70f-b3b57334900d",
+        "value": "палочка"
+      },
+      {
+        "questionId": "f8564bd2-6f86-48e1-a0c1-6074c2850e11",
+        "value": "сладкое "
+      }
+    ],
+    "submittedAt": "2026-06-02T22:39:36.894Z"
+  },
+  {
+    "id": "0a3dbeb2-6c8b-4e62-bdb2-628cf8fa05a8",
+    "surveyId": "5fae6a89-e241-4fe3-b4b0-a188910cd964",
+    "answers": [
+      {
+        "questionId": "03413cc9-0f04-40d2-bcee-ddc1255c8160",
+        "value": "2"
+      },
+      {
+        "questionId": "061e2c4e-076d-476b-81b5-e5e61d900e3b",
+        "value": "рудь"
+      },
+      {
+        "questionId": "ea7e61d1-3d70-458a-b70f-b3b57334900d",
+        "value": "вафелька"
+      },
+      {
+        "questionId": "f8564bd2-6f86-48e1-a0c1-6074c2850e11",
+        "value": "кислое "
+      }
+    ],
+    "submittedAt": "2026-06-02T22:40:08.612Z"
+  },
+  {
+    "id": "ab9cea44-9534-4fa5-ba22-97473db38d63",
+    "surveyId": "5fae6a89-e241-4fe3-b4b0-a188910cd964",
+    "answers": [
+      {
+        "questionId": "03413cc9-0f04-40d2-bcee-ddc1255c8160",
+        "value": "1"
+      },
+      {
+        "questionId": "ea7e61d1-3d70-458a-b70f-b3b57334900d",
+        "value": "палочка"
+      },
+      {
+        "questionId": "f8564bd2-6f86-48e1-a0c1-6074c2850e11",
+        "value": "фруктовое"
+      },
+      {
+        "questionId": "74efeeb1-46eb-4119-a1af-4c52699e5ef0",
+        "value": "1"
+      },
+      {
+        "questionId": "b18fd686-1630-4817-85ed-e302ed92e733",
+        "value": "1"
+      },
+      {
+        "questionId": "061e2c4e-076d-476b-81b5-e5e61d900e3b",
+        "value": "рудь"
+      }
+    ],
+    "submittedAt": "2026-06-02T23:00:10.090Z"
   }
 ]
